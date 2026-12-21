@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+.dev.vars
+
+# Build output and Wrangler local state
+dist/
+.wrangler/
+node_modules/
+
+# Claude Code local settings
+.claude/
