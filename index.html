@@ -219,7 +219,7 @@
       padding: 2rem 2rem 1.5rem;
       text-align: center;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
       background: var(--bg-raised);
       position: relative;
       min-height: 302px;
@@ -243,7 +243,7 @@
       border: 1px solid var(--border);
       display: grid;
       place-items: center;
-      transition: all 0.25s ease;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
     }
     .dropzone:hover .dropzone-icon {
       background: var(--accent);
@@ -664,7 +664,7 @@
       border-radius: var(--radius-lg);
       padding: 2rem 2rem 1.5rem;
       text-align: center;
-      transition: all 0.25s ease;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
       background: var(--bg-raised);
     }
     .searchzone h3 {
@@ -880,6 +880,9 @@
     }
     .delay-1 { animation-delay: 0.04s; }
     .delay-2 { animation-delay: 0.08s; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-in { animation: none; }
+    }
   </style>
 </head>
 <body>
@@ -904,7 +907,7 @@
       <div class="column animate-in delay-1">
         <div class="column-header">
           <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="17 8 12 3 7 8"/>
               <line x1="12" y1="3" x2="12" y2="15"/>
@@ -917,7 +920,7 @@
           <div class="dropzone" id="dropZone">
             <input type="file" id="fileInput" accept=".png,.jpg,.jpeg,.gif,image/png,image/jpeg,image/gif" aria-labelledby="fileInputLabel">
             <div class="dropzone-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="17 8 12 3 7 8"/>
                 <line x1="12" y1="3" x2="12" y2="15"/>
@@ -1022,11 +1025,11 @@
           <div class="button-row">
             <button class="btn btn-secondary" id="resetBtn">Reset</button>
             <button class="btn btn-primary" id="copyBtn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               Copy
             </button>
             <button class="btn btn-primary" id="downloadBtn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download
             </button>
           </div>
@@ -1060,7 +1063,7 @@
                 </label>
               </div>
               <button class="btn btn-primary" id="exportAllBtn">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 Export Selected
               </button>
             </div>
@@ -1072,7 +1075,7 @@
       <div class="column animate-in delay-2">
         <div class="column-header">
           <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="11" cy="11" r="8"/>
               <path d="M21 21l-4.35-4.35"/>
             </svg>
@@ -1083,7 +1086,7 @@
         <div class="card">
           <div class="searchzone" id="searchZone">
             <div class="dropzone-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="11" r="8"/>
                 <path d="M21 21l-4.35-4.35"/>
               </svg>
@@ -1214,11 +1217,11 @@
           <div class="button-row">
             <button class="btn btn-secondary" id="brandResetBtn">Reset</button>
             <button class="btn btn-primary" id="brandCopyBtn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               Copy
             </button>
             <button class="btn btn-primary" id="brandDownloadBtn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download
             </button>
           </div>
@@ -1252,7 +1255,7 @@
                 </label>
               </div>
               <button class="btn btn-primary" id="brandExportAllBtn">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 Export Selected
               </button>
             </div>
@@ -1293,13 +1296,11 @@
 
       for (let i = 0; i < sampleCount; i++) {
         const x = Math.floor((w / sampleCount) * i);
-        samples.push(ctx.getImageData(x, 0, 1, 1).data);
-        samples.push(ctx.getImageData(x, h - 1, 1, 1).data);
+        samples.push(ctx.getImageData(x, 0, 1, 1).data, ctx.getImageData(x, h - 1, 1, 1).data);
       }
       for (let i = 0; i < sampleCount; i++) {
         const y = Math.floor((h / sampleCount) * i);
-        samples.push(ctx.getImageData(0, y, 1, 1).data);
-        samples.push(ctx.getImageData(w - 1, y, 1, 1).data);
+        samples.push(ctx.getImageData(0, y, 1, 1).data, ctx.getImageData(w - 1, y, 1, 1).data);
       }
 
       let r = 0, g = 0, b = 0, a = 0;
@@ -1973,8 +1974,9 @@
       }
 
       if (!response.ok) {
-        const detail = typeof data?.message === 'string' ? data.message
-          : typeof data?.error === 'string' ? data.error : '';
+        let detail = '';
+        if (typeof data?.message === 'string') detail = data.message;
+        else if (typeof data?.error === 'string') detail = data.error;
         throw new Error(detail || fallbackMessage);
       }
 
